@@ -1,12 +1,12 @@
+import Mathlib.GroupTheory.Perm.Cycle.Type
+import Mathlib.Algebra.GCDMonoid.Multiset
+import Mathlib.Data.Rat.Defs
+
 /-!
 # Counterexample to Zieve's conjecture for three branch points (d = 11)
 
 Discovered computationally by Axel Bas Davies and Gemini 4 Neon.
 -/
-
-import Mathlib.GroupTheory.Perm.Cycle.Type
-import Mathlib.Algebra.GCDMonoid.Multiset
-import Mathlib.Data.Rat.Defs
 
 namespace OMA.S_aist_zieve_conjecture_three_branch_points
 
@@ -37,7 +37,7 @@ def b_bad : Multiset ℕ := {2, 2, 2, 2, 2, 1}
 def c_bad : Multiset ℕ := {4, 4, 3}
 
 -- 2. State the negation of the theorem
-theorem zieve_is_false : ¬ OMA.S_aist_zieve_conjecture_three_branch_points.main := by
+theorem OMA.disproof : ¬ OMA.S_aist_zieve_conjecture_three_branch_points.main := by
   intro h_main
   have h_spec := h_main 11 (by decide) a_bad b_bad c_bad 
     (by decide) (by decide) (by decide) 
